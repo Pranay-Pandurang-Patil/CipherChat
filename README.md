@@ -37,8 +37,8 @@ The current application supports:
 - Room-based messaging
 - Backend API development with Flask
 - PostgreSQL database integration
-- A browser-based interface built with HTML, CSS, and JavaScript
-- A Python TCP socket-based client-server chat implementation
+- Browser-based interface built with HTML, CSS, and JavaScript
+- Python TCP socket-based client-server chat implementation
 
 ---
 
@@ -630,7 +630,7 @@ CipherChat implements several foundational security mechanisms:
 
 The current browser application passes the logged-in username to API endpoints rather than using a production-grade session or token authentication system.
 
-Therefore, the project should be considered a **learning/portfolio application**, not a production-ready messaging service.
+Therefore, the project should be considered a **learning/portfolio application** and not a production-ready messaging service.
 
 ---
 
