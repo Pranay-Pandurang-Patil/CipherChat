@@ -78,10 +78,9 @@ The current application supports:
 - Room owner/member roles
 - Maximum room membership support
 - Room member listing
-- Persistent room membership
+- Persistent room membership and room messages
 - Backend-driven room list
 - Room message history
-- Persistent room messages
 
 ---
 
@@ -107,8 +106,7 @@ A user who is not a member of a room cannot access its protected room informatio
 - User search
 - Private chat interface
 - Chat room interface
-- Create room interface
-- Join room interface
+- Create and  Join room interface
 - Room members modal
 - Message bubbles
 - Responsive layout
